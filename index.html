@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurum Bakery — Artisan Luxury Confections</title>
+  <meta name="description" content="Handcrafted luxury pastries, cakes, and cookies baked fresh daily. Order now for same-day delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ PRELOADER ═══════════════════ -->
+  <div id="preloader">
+    <div class="loader-ring outer"></div>
+    <div class="loader-ring middle"></div>
+    <div class="loader-ring inner"></div>
+    <div class="loader-brand">
+      <span class="loader-aurum">AURUM</span>
+      <span class="loader-bakery">BAKERY</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ CURSOR ═══════════════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════════════ NAV ═══════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">Aurum</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#products">Menu</a></li>
+      <li><a href="#about">Story</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/1234567890?text=Hi%2C%20I%20want%20to%20place%20an%20order" target="_blank" class="nav-cta">Order Now</a>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Home</a></li>
+      <li><a href="#products" class="mob-link">Menu</a></li>
+      <li><a href="#about" class="mob-link">Story</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><a href="https://wa.me/1234567890?text=Hi%2C%20I%20want%20to%20place%20an%20order" class="mob-link mob-order">Order Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="hero-floating-items">
+      <span class="float-item fi-1">🍪</span>
+      <span class="float-item fi-2">🥐</span>
+      <span class="float-item fi-3">✨</span>
+      <span class="float-item fi-4">🍰</span>
+      <span class="float-item fi-5">✨</span>
+      <span class="float-item fi-6">🍪</span>
+      <span class="float-item fi-7">🥐</span>
+      <span class="float-item fi-8">✨</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-hero">— Artisan Confections Since 2008 —</p>
+      <h1 class="hero-title reveal-hero">
+        <span>Baked with</span>
+        <em>Passion,</em>
+        <span>Served with</span>
+        <em>Gold.</em>
+      </h1>
+      <p class="hero-sub reveal-hero">Handcrafted luxury pastries, cakes, and cookies — freshly baked every morning. Experience the art of fine baking.</p>
+      <div class="hero-actions reveal-hero">
+        <a href="#products" class="btn btn-primary">Explore Menu</a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-urgency reveal-hero">
+        <span class="urgency-dot"></span>
+        Freshly baked daily &nbsp;•&nbsp; Limited stock available
+      </div>
+    </div>
+
+    <!-- 3D Cake Centerpiece -->
+    <div class="hero-3d-wrap" id="hero3d">
+      <div class="cake-scene" id="cakeScene">
+        <div class="cake-shadow"></div>
+        <div class="cake-wrapper" id="cakeWrapper">
+          <!-- Tier 3 (top) -->
+          <div class="cake-tier tier-top">
+            <div class="tier-face tier-top-face"></div>
+            <div class="tier-side" style="--i:0"></div>
+            <div class="tier-side" style="--i:1"></div>
+            <div class="tier-side" style="--i:2"></div>
+            <div class="tier-side" style="--i:3"></div>
+            <div class="tier-bottom"></div>
+            <div class="cake-topper">✦</div>
+          </div>
+          <!-- Tier 2 (middle) -->
+          <div class="cake-tier tier-mid">
+            <div class="tier-face tier-mid-face"></div>
+            <div class="tier-side" style="--i:0"></div>
+            <div class="tier-side" style="--i:1"></div>
+            <div class="tier-side" style="--i:2"></div>
+            <div class="tier-side" style="--i:3"></div>
+            <div class="tier-bottom"></div>
+            <div class="cake-decor">🌸</div>
+          </div>
+          <!-- Tier 1 (base) -->
+          <div class="cake-tier tier-base">
+            <div class="tier-face tier-base-face"></div>
+            <div class="tier-side" style="--i:0"></div>
+            <div class="tier-side" style="--i:1"></div>
+            <div class="tier-side" style="--i:2"></div>
+            <div class="tier-side" style="--i:3"></div>
+            <div class="tier-bottom"></div>
+          </div>
+          <!-- Candles -->
+          <div class="candle c1"><div class="flame"></div></div>
+          <div class="candle c2"><div class="flame"></div></div>
+          <div class="candle c3"><div class="flame"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ MARQUEE ═══════════════════ -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>Artisan Cakes</span><span class="sep">✦</span>
+      <span>French Pastries</span><span class="sep">✦</span>
+      <span>Handcrafted Cookies</span><span class="sep">✦</span>
+      <span>Custom Orders</span><span class="sep">✦</span>
+      <span>Fresh Daily</span><span class="sep">✦</span>
+      <span>Premium Ingredients</span><span class="sep">✦</span>
+      <span>Artisan Cakes</span><span class="sep">✦</span>
+      <span>French Pastries</span><span class="sep">✦</span>
+      <span>Handcrafted Cookies</span><span class="sep">✦</span>
+      <span>Custom Orders</span><span class="sep">✦</span>
+      <span>Fresh Daily</span><span class="sep">✦</span>
+      <span>Premium Ingredients</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ PRODUCTS ═══════════════════ -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">— Our Creations —</p>
+        <h2 class="section-title">Crafted for <em>Connoisseurs</em></h2>
+        <p class="section-sub">Each piece is a masterwork — baked with heritage recipes and the finest seasonal ingredients.</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cake">Cakes</button>
+        <button class="filter-btn" data-filter="cookie">Cookies</button>
+        <button class="filter-btn" data-filter="pastry">Pastries</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+
+        <div class="product-card reveal" data-cat="cake">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80&fm=webp" alt="Dark Chocolate Gateau" loading="lazy" />
+            <div class="card-badge">Bestseller</div>
+          </div>
+          <div class="card-body">
+            <h3>Dark Chocolate Gateau</h3>
+            <p>Belgian couverture, espresso ganache, 72% cacao layers with gold leaf finish.</p>
+            <div class="card-footer">
+              <span class="price">$48</span>
+              <button class="btn-order" data-product="Dark Chocolate Gateau">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-cat="pastry">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80&fm=webp" alt="Almond Croissant" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Almond Croissant</h3>
+            <p>Laminated twice-baked dough, frangipane cream, toasted slivered almonds.</p>
+            <div class="card-footer">
+              <span class="price">$8</span>
+              <button class="btn-order" data-product="Almond Croissant">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-cat="cookie">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80&fm=webp" alt="Brown Butter Cookie" loading="lazy" />
+            <div class="card-badge">New</div>
+          </div>
+          <div class="card-body">
+            <h3>Brown Butter Cookies</h3>
+            <p>Nutty browned butter, Valrhona chips, fleur de sel, soft-baked center.</p>
+            <div class="card-footer">
+              <span class="price">$14 / 6</span>
+              <button class="btn-order" data-product="Brown Butter Cookies">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-cat="cake">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80&fm=webp" alt="Strawberry Chantilly" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Strawberry Chantilly</h3>
+            <p>Vanilla génoise, mascarpone chantilly, fresh macerated strawberries.</p>
+            <div class="card-footer">
+              <span class="price">$42</span>
+              <button class="btn-order" data-product="Strawberry Chantilly Cake">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-cat="pastry">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1601000938259-5024a25c4edd?w=600&q=80&fm=webp" alt="Classic Éclair" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Classic Chocolate Éclair</h3>
+            <p>Choux pastry, silky pastry cream, mirror-glaze chocolate fondant.</p>
+            <div class="card-footer">
+              <span class="price">$7</span>
+              <button class="btn-order" data-product="Classic Chocolate Éclair">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-cat="cookie">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80&fm=webp" alt="Pistachio Macarons" loading="lazy" />
+            <div class="card-badge">Chef's Pick</div>
+          </div>
+          <div class="card-body">
+            <h3>Pistachio Macarons</h3>
+            <p>Sicilian pistachio shells, white chocolate & pistachio ganache filling.</p>
+            <div class="card-footer">
+              <span class="price">$18 / 6</span>
+              <button class="btn-order" data-product="Pistachio Macarons">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /product-grid -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="about-bg-lines"></div>
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual reveal">
+          <div class="about-img-frame">
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=600&q=80&fm=webp" alt="Baker at work" loading="lazy" />
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card reveal">
+              <span class="stat-num" data-target="16">0</span>
+              <span class="stat-label">Years of Craft</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-num" data-target="240">0</span><span class="stat-suffix">K+</span>
+              <span class="stat-label">Pastries Sold</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-num" data-target="98">0</span><span class="stat-suffix">%</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="section-eyebrow">— The Aurum Story —</p>
+          <h2 class="section-title">Where Heritage<br><em>Meets Mastery</em></h2>
+          <p>Founded in Paris-trained kitchens and rooted in classical French technique, Aurum Bakery was born from a single belief: that every bite deserves to be extraordinary.</p>
+          <p>We source only the finest ingredients — Valrhona chocolate, AOP butter, heritage grain flours — and combine them with generations-old recipes refined to perfection.</p>
+          <p>Every morning before dawn, our bakers transform these ingredients into edible art. Because luxury isn't just a price tag — it's the care behind every crumb.</p>
+          <div class="about-signature">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=200&q=80&fm=webp" alt="Chef" loading="lazy" class="chef-avatar" />
+            <div>
+              <strong>Elise Moreau</strong>
+              <span>Founder & Head Pâtissier</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">— Kind Words —</p>
+        <h2 class="section-title">Loved by <em>Thousands</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The Dark Chocolate Gateau was the most incredible cake I've ever tasted. Absolute perfection for our anniversary."</p>
+          <div class="testi-author"><strong>Sophia L.</strong> — New York</div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Ordered the macarons for a corporate event — they disappeared in minutes. Every guest was asking where they came from."</p>
+          <div class="testi-author"><strong>James R.</strong> — London</div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The croissants remind me of my favourite boulangerie in Paris. Flaky, buttery, golden. Worth every penny."</p>
+          <div class="testi-author"><strong>Camille D.</strong> — Paris</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT / CTA ═══════════════════ -->
+  <section id="contact" class="section cta-section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div class="cta-glow"></div>
+        <p class="section-eyebrow">— Place Your Order —</p>
+        <h2 class="cta-title">Ready to Indulge?</h2>
+        <p class="cta-sub">Message us on WhatsApp for same-day orders, custom cakes, and event catering. We reply within minutes.</p>
+        <a href="https://wa.me/1234567890?text=Hi%2C%20I'd%20like%20to%20place%20an%20order%20at%20Aurum%20Bakery" target="_blank" class="btn btn-primary btn-large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <div class="cta-urgency">
+          <span class="urgency-dot"></span>
+          We're open · Freshly baked daily · Order before 2 PM for same-day
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><span class="logo-icon">✦</span><span class="logo-text">Aurum</span></div>
+          <p>Artisan luxury confections, handcrafted every morning with love and precision.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#products">Menu</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon – Fri: 7am – 7pm</li>
+            <li>Saturday: 7am – 5pm</li>
+            <li>Sunday: 8am – 3pm</li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="https://wa.me/1234567890" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Aurum Bakery. All rights reserved.</p>
+        <p>Made with <span style="color:var(--gold)">✦</span> and Passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ FLOATING WHATSAPP ═══════════════════ -->
+  <a href="https://wa.me/1234567890?text=Hi%2C%20I'd%20like%20to%20place%20an%20order" target="_blank" class="wa-float" id="waFloat" aria-label="WhatsApp Order">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-tooltip">Order via WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
